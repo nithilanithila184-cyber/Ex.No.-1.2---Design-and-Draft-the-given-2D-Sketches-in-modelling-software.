@@ -34,7 +34,7 @@
  
 
  ## OUTPUT
- <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f3348012-5f8b-49fb-8686-976dfd79e6a4" />
+ <img width="993" height="712" alt="Screenshot 2026-12-03 214549" src="https://github.com/user-attachments/assets/2f2e3952-d41a-4069-acbc-4ea4ec5ebb15" />
 
  
  
